@@ -1,4 +1,4 @@
-# Firmwares
+# FM-1 Firmwares
 
 Here are some open source firmwares for the [M-Vave FM-1](https://www.cuvave.com/product?id=fm-1) that Luke has developed using Jan Schulten's [Vibe Coding Template](https://github.com/JanSchulten/FM1-Firmware-VibeCoding-Template) (itself based on [Felucca](https://github.com/hugelton/Felucca)). Each firmware has a web emulator, a web installer, and a downloadable package. All the firmwares are accessable using both [MiditoSpeech](https://idmnyu.github.io/synthaccess/MIDItoSpeech/) and the [FM-1 Screen Reader](https://charlesvestal.github.io/fm1-reader/).
 
