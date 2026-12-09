@@ -45,7 +45,7 @@ In order to be authorized for Audio Lab access, you will need to be trained on t
 - Turn the power off when you leave. **REMEMBER TO SWITCH POWER OFF ONLY ON THE POWER CONDITIONERS, INSTRUMENT AMPLIFIERS, AND OSCILLOSCOPES.**
 - Leave things so that they're ready for the next person. For the analog synthesizers, take your patch down and store your cables back in the rack; for the center table, normalize the mixing board.
 - **DON'T UNPLUG THINGS!!!** Specifically:
-    - Don't unplug electrical power for individual pieces of equipment, or use individual power switches on equipment that has them (e.g. the power speakers, the TTSH, the Prophet-6). The power conditioners and center table power strips should be the only way things are turned off and on.
+    - Don't unplug electrical power for individual pieces of equipment, or use individual power switches on equipment that has them (e.g. the powered speakers, the TTSH, the Prophet-6). The power conditioners and center table power strips should be the only way things are turned off and on.
     - Don't disconnect audio connections other than banana and mini jacks used in modular patching. If it's an audio cable running between a piece of equipment and a mixer, or between a mixer and loudspeakers, leave it alone. Please speak to an IDM staff member if you need to hook up new equipment or want to do something that you don't know how to do.
     - Don't disconnect the ground wires (gray banana jacks) woven between and among the Serge synthesizers. The Serge system depends on a common grounding connection between everything.
 - Turn the lights off when you leave (switches are by the door), including the faerie lights and spots in the main lab (the switch is against the back wall to the right of the closet).
