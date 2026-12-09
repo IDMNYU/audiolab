@@ -55,7 +55,7 @@ In order to be authorized for Audio Lab access, you will need to be trained on t
 
 ## Accessibility Plan
 
-The IDM Audio Lab is designed to be an inclusive, [accessible](https://idmnyu.github.io/synthaccess/) space, and a number of our users may have disabilities. To this end, please adhere to the following guidelines:
+The IDM Audio Lab is designed to be an inclusive, [accessible](https://idmnyu.github.io/synthaccess/) space, and a significant number of our users are artists with disabilities. To this end, please adhere to the following guidelines:
 
 - Return all rolling chairs to their places pushed into the tables, which are marked by glitter tape stripes matching the stripes on the backs of the chairs. There are eight chairs in total marked in that way:
 
