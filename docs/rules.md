@@ -55,7 +55,7 @@ In order to be authorized for Audio Lab access, you will need to be trained on t
 
 ## Accessibility Plan
 
-The IDM Audio Lab is designed to be an inclusive, accessible space, and a number of our users may have disabilities. To this end, please adhere to the following guidelines:
+The IDM Audio Lab is designed to be an inclusive, [accessible](https://idmnyu.github.io/synthaccess/) space, and a number of our users may have disabilities. To this end, please adhere to the following guidelines:
 
 - Return all rolling chairs to their places pushed into the tables, which are marked by glitter tape stripes matching the stripes on the backs of the chairs. There are eight chairs in total marked in that way:
 
@@ -86,7 +86,9 @@ Who to write for help:
 
 - R. Luke DuBois - IDM Research Director - dubois@nyu.edu
 - Kelly Heaton - IDM Adjunct Faculty, *Analog Heaven* - kbh8174@nyu.edu
+- Dani Dobkin - IDM Adjunct Faculty, *Sound Studio* - dd2640@nyu.edu
 - Aiste Merfeldaite - IDM Audio GRA - am17007@nyu.edu
+- Ciarra Black - IDM [SynthAccess](https://idmnyu.github.io/synthaccess/) GRA - cab10153@nyu.edu
 - Jason Wallach - IDM Audio Lab Designer-in-Residence - jmw792@nyu.edu
 - Eric Maiello - IDM Administrative Director (*for room access issues only*) - em1680@nyu.edu
 
