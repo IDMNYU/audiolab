@@ -20,4 +20,6 @@ Last updated Fall, 2026.
 
 **[Artist Residency Program](./artists.md)**
 
+**[YouTube Channel](https://www.youtube.com/@idmaudiolab)**
+
 The only good system is a sound system.
