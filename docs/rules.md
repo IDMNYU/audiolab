@@ -29,7 +29,7 @@ The IDM Audio Lab is **not a commercial studio**. Under no circumstances can you
 
 ## Lab Policies
 
-In order to be authorized for Audio Lab access, you will need to be trained on the equipment either by Luke or the IDM audio GRA. We'll then send in your card ID and switch on your access to the space.
+In order to be authorized for Audio Lab access, you will need to be trained on the equipment either by Luke or one of the IDM audio GRAs. We'll then send in your card ID and switch on your access to the space.
 
 *Please observe the following rules while working in the Audio Lab*
 
