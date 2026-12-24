@@ -6,7 +6,7 @@ Information about the IDM Audio Lab (2MTC, Room 824)
 
 Last updated Fall, 2026.
 
-**[Policies, Rules, Reservations, Accessibility, and Contacts](./rules.md)**
+**[Policies, Accessibility, and Contacts](./rules.md)**
 
 **[The Synthesizers](./synths.md)**
 
