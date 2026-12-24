@@ -84,7 +84,7 @@ The IDM Audio Lab has a Discord channel. Reach out to Luke for the invite link.
 
 Who to write for help:
 
-- R. Luke DuBois - IDM Research Director - dubois@nyu.edu
+- R. Luke DuBois - IDM Faculty - dubois@nyu.edu
 - Kelly Heaton - IDM Adjunct Faculty, *Analog Heaven* - kbh8174@nyu.edu
 - Dani Dobkin - IDM Adjunct Faculty, *Sound Studio* - dd2640@nyu.edu
 - Aiste Merfeldaite - IDM Audio GRA - am17007@nyu.edu
